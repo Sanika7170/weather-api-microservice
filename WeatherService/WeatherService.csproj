@@ -2,9 +2,9 @@
 
   <PropertyGroup>
     <OutputType>Exe</OutputType>
-    <PackageId>{{NAMESPACE}}</PackageId>
-    <RootNamespace>{{NAMESPACE}}</RootNamespace>
-    <TargetFramework>net9.0</TargetFramework>
+    <PackageId>WeatherService</PackageId>
+    <RootNamespace>WeatherService</RootNamespace>
+    <TargetFramework>net10.0</TargetFramework>
     <RuntimeIdentifiers>linux-x64</RuntimeIdentifiers>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
@@ -21,7 +21,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="cloops.microservices" Version="*" />
+    <PackageReference Include="CLOOPS.microservices" Version="*" />
 
     <!-- Bring in your central schema package here -->
   </ItemGroup>

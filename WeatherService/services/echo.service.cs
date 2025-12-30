@@ -1,6 +1,6 @@
 using Microsoft.Extensions.Logging;
 
-namespace {{NAMESPACE}}.services;
+namespace WeatherService.services;
 
 public class EchoService
 {

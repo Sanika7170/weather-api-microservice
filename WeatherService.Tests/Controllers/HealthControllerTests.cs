@@ -2,11 +2,11 @@ using Xunit;
 using Moq;
 using Microsoft.Extensions.Logging;
 using NATS.Client.Core;
-using {{NAMESPACE}}.controllers;
-using {{NAMESPACE}}.services;
-using {{NAMESPACE}}.services.http;
+using WeatherService.controllers;
+using WeatherService.services;
+using WeatherService.services.http;
 
-namespace {{NAMESPACE}}.Tests.Controllers;
+namespace WeatherService.Tests.Controllers;
 
 public class HealthControllerTests
 {

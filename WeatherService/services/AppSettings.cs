@@ -1,4 +1,4 @@
-namespace {{NAMESPACE}}.services;
+namespace WeatherService.services;
 
 public class AppSettings : BaseAppSettings
 {
